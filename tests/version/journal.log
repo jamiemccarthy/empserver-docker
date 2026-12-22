@@ -38,13 +38,13 @@
     Play#0 output Play#0 1 A non-aggi, 100 fertility sector can grow 0.12 food per ETU.
     Play#0 output Play#0 1 1000 civilians will harvest 1.3 food per ETU.
     Play#0 output Play#0 1 1000 civilians will give birth to 5.0 babies per ETU.
-    Play#0 output Play#0 1 1000 uncompensated workers will give birth to 2.5 babies.
+    Play#0 output Play#0 1 1000 unfree workers will give birth to 2.5 babies.
     Play#0 output Play#0 1 In one time unit, 1000 people eat 0.5 units of food.
     Play#0 output Play#0 1 1000 babies eat 6.0 units of food becoming adults.
     Play#0 output Play#0 1 No food is needed!
     Play#0 output Play#0 1
     Play#0 output Play#0 1 Banks pay $250.00 in interest per 1000 gold bars per ETU.
-    Play#0 output Play#0 1 1000 civilians generate $8.33, uncompensated workers $1.78 each time unit.
+    Play#0 output Play#0 1 1000 civilians generate $8.33, unfree workers $1.78 each time unit.
     Play#0 output Play#0 1 1000 active military cost $83.33, reserves cost $8.33.
     Play#0 output Play#0 1 Up to 50 avail can roll over an update.
     Play#0 output Play#0 1 Happiness p.e. requires 1 happy stroller per 10000 civilians.
@@ -596,7 +596,7 @@
     Play#0 output Play#0 1   o     50  yes   1  1  1 10  1  1   50  oil
     Play#0 output Play#0 1   l     20  yes   1  1  1 10  1  1  100  light products
     Play#0 output Play#0 1   h     40  yes   1  1  1 10  1  1  100  heavy products
-    Play#0 output Play#0 1   u     50  yes   2  1  1  2  1  1    2  uncompensated workers
+    Play#0 output Play#0 1   u     50  yes   2  1  1  2  1  1    2  unfree workers
     Play#0 output Play#0 1   r     50  yes   8  1  1 10  1  1 1000  radioactive materials
     Play#0 output Play#0 6 0 640
     Play#0 input show product
@@ -792,7 +792,7 @@
     Play#0 output Play#0 1     gives the cold shoulder to %s and declares neutral relations
     Play#0 output Play#0 1 65 Foreign Affairs         3
     Play#0 output Play#0 1     upgrades relations with %s to hostile
-    Play#0 output Play#0 1     forgives %s of past war crimes but remains hostile
+    Play#0 output Play#0 1     eases its stance toward %s but remains hostile
     Play#0 output Play#0 1 66 Foreign Affairs         3
     Play#0 output Play#0 1     downgrades relations with %s to hostile
     Play#0 output Play#0 1     is suspicious that %s has hostile intentions
@@ -831,7 +831,7 @@
     Play#0 output Play#0 1     loses parachutists in failed air-assault of %s
     Play#0 output Play#0 1 80 Business & Economics    0
     Play#0 output Play#0 1     is unable to fulfill its financial obligations to %s
-    Play#0 output Play#0 1     welches on a deal with %s
+    Play#0 output Play#0 1     reneges on a deal with %s
     Play#0 output Play#0 1 81 The Front Line         -3
     Play#0 output Play#0 1     is repelled by %s while attempting to board a land unit
     Play#0 output Play#0 1     forces prove inept at boarding %s's land unit
@@ -1810,7 +1810,7 @@
     Play#0 output Play#0 1 9 "oil" "o" 50 1 1 1 1 10 1 1 50
     Play#0 output Play#0 1 10 "light\\040products" "l" 20 1 1 1 1 10 1 1 100
     Play#0 output Play#0 1 11 "heavy\\040products" "h" 40 1 1 1 1 10 1 1 100
-    Play#0 output Play#0 1 12 "uncompensated\\040workers" "u" 50 1 2 1 1 2 1 1 2
+    Play#0 output Play#0 1 12 "unfree\\040workers" "u" 50 1 2 1 1 2 1 1 2
     Play#0 output Play#0 1 13 "radioactive\\040materials" "r" 50 1 8 1 1 10 1 1 1000
     Play#0 output Play#0 1 /14
     Play#0 output Play#0 6 0 640
@@ -2058,7 +2058,7 @@
     Play#0 output Play#0 1 62 "downgrades\\040relations\\040with\\040%s\\040to\\040friendly" "cools\\040relations\\040with\\040%s\\040to\\040friendly" 0 1
     Play#0 output Play#0 1 63 "upgrades\\040relations\\040with\\040%s\\040to\\040neutral" "Foreign\\040Ministry\\040declares\\040\\042%s\\040is\\040A-OK.\\042" 2 1
     Play#0 output Play#0 1 64 "downgrades\\040relations\\040with\\040%s\\040to\\040neutral" "gives\\040the\\040cold\\040shoulder\\040to\\040%s\\040and\\040declares\\040neutral\\040relations" 0 1
-    Play#0 output Play#0 1 65 "upgrades\\040relations\\040with\\040%s\\040to\\040hostile" "forgives\\040%s\\040of\\040past\\040war\\040crimes\\040but\\040remains\\040hostile" 3 1
+    Play#0 output Play#0 1 65 "upgrades\\040relations\\040with\\040%s\\040to\\040hostile" "eases\\040its\\040stance\\040toward\\040%s\\040but\\040remains\\040hostile" 3 1
     Play#0 output Play#0 1 66 "downgrades\\040relations\\040with\\040%s\\040to\\040hostile" "is\\040suspicious\\040that\\040%s\\040has\\040hostile\\040intentions" 3 1
     Play#0 output Play#0 1 67 "sector\\040is\\040struck\\040by\\040a\\040sub-launched\\040missile" "sector\\040devastated\\040by\\040missile" 0 5
     Play#0 output Play#0 1 68 "ship\\040is\\040hit\\040by\\040a\\040sub-launched\\040missile" "ship\\040damaged\\040by\\040marine\\040missile" 0 5
@@ -2071,7 +2071,7 @@
     Play#0 output Play#0 1 75 "parachutists\\040grab\\040unoccupied\\040land" "paratroopers\\040break\\040new\\040ground" 0 8
     Play#0 output Play#0 1 76 "sailors\\040repelled\\040by\\040%s\\040coast-guard" "naval\\040forces\\040massacred\\040in\\040failed\\040assault\\040of\\040%s" 4 2
     Play#0 output Play#0 1 77 "paratroopers\\040destroyed\\040in\\040failed\\040air-assault\\040on\\040%s" "loses\\040parachutists\\040in\\040failed\\040air-assault\\040of\\040%s" 4 2
-    Play#0 output Play#0 1 80 "is\\040unable\\040to\\040fulfill\\040its\\040financial\\040obligations\\040to\\040%s" "welches\\040on\\040a\\040deal\\040with\\040%s" 0 7
+    Play#0 output Play#0 1 80 "is\\040unable\\040to\\040fulfill\\040its\\040financial\\040obligations\\040to\\040%s" "reneges\\040on\\040a\\040deal\\040with\\040%s" 0 7
     Play#0 output Play#0 1 81 "is\\040repelled\\040by\\040%s\\040while\\040attempting\\040to\\040board\\040a\\040land\\040unit" "forces\\040prove\\040inept\\040at\\040boarding\\040%s's\\040land\\040unit" -3 2
     Play#0 output Play#0 1 82 "mercenaries\\040board\\040one\\040of\\040%s's\\040land\\040units" "elite\\040forces\\040board\\040%s\\040land\\040unit" -2 2
     Play#0 output Play#0 1 /72
@@ -2526,7 +2526,7 @@
     Play#1 output Play#1 1 9 "oil" "o" 50 1 1 1 1 10 1 1 50
     Play#1 output Play#1 1 10 "light\\040products" "l" 20 1 1 1 1 10 1 1 100
     Play#1 output Play#1 1 11 "heavy\\040products" "h" 40 1 1 1 1 10 1 1 100
-    Play#1 output Play#1 1 12 "uncompensated\\040workers" "u" 50 1 2 1 1 2 1 1 2
+    Play#1 output Play#1 1 12 "unfree\\040workers" "u" 50 1 2 1 1 2 1 1 2
     Play#1 output Play#1 1 13 "radioactive\\040materials" "r" 50 1 8 1 1 10 1 1 1000
     Play#1 output Play#1 1 /14
     Play#1 output Play#1 6 0 0
@@ -2709,7 +2709,7 @@
     Play#1 output Play#1 1 62 "downgrades\\040relations\\040with\\040%s\\040to\\040friendly" "cools\\040relations\\040with\\040%s\\040to\\040friendly" 0 1
     Play#1 output Play#1 1 63 "upgrades\\040relations\\040with\\040%s\\040to\\040neutral" "Foreign\\040Ministry\\040declares\\040\\042%s\\040is\\040A-OK.\\042" 2 1
     Play#1 output Play#1 1 64 "downgrades\\040relations\\040with\\040%s\\040to\\040neutral" "gives\\040the\\040cold\\040shoulder\\040to\\040%s\\040and\\040declares\\040neutral\\040relations" 0 1
-    Play#1 output Play#1 1 65 "upgrades\\040relations\\040with\\040%s\\040to\\040hostile" "forgives\\040%s\\040of\\040past\\040war\\040crimes\\040but\\040remains\\040hostile" 3 1
+    Play#1 output Play#1 1 65 "upgrades\\040relations\\040with\\040%s\\040to\\040hostile" "eases\\040its\\040stance\\040toward\\040%s\\040but\\040remains\\040hostile" 3 1
     Play#1 output Play#1 1 66 "downgrades\\040relations\\040with\\040%s\\040to\\040hostile" "is\\040suspicious\\040that\\040%s\\040has\\040hostile\\040intentions" 3 1
     Play#1 output Play#1 1 67 "sector\\040is\\040struck\\040by\\040a\\040sub-launched\\040missile" "sector\\040devastated\\040by\\040missile" 0 5
     Play#1 output Play#1 1 68 "ship\\040is\\040hit\\040by\\040a\\040sub-launched\\040missile" "ship\\040damaged\\040by\\040marine\\040missile" 0 5
@@ -2722,7 +2722,7 @@
     Play#1 output Play#1 1 75 "parachutists\\040grab\\040unoccupied\\040land" "paratroopers\\040break\\040new\\040ground" 0 8
     Play#1 output Play#1 1 76 "sailors\\040repelled\\040by\\040%s\\040coast-guard" "naval\\040forces\\040massacred\\040in\\040failed\\040assault\\040of\\040%s" 4 2
     Play#1 output Play#1 1 77 "paratroopers\\040destroyed\\040in\\040failed\\040air-assault\\040on\\040%s" "loses\\040parachutists\\040in\\040failed\\040air-assault\\040of\\040%s" 4 2
-    Play#1 output Play#1 1 80 "is\\040unable\\040to\\040fulfill\\040its\\040financial\\040obligations\\040to\\040%s" "welches\\040on\\040a\\040deal\\040with\\040%s" 0 7
+    Play#1 output Play#1 1 80 "is\\040unable\\040to\\040fulfill\\040its\\040financial\\040obligations\\040to\\040%s" "reneges\\040on\\040a\\040deal\\040with\\040%s" 0 7
     Play#1 output Play#1 1 81 "is\\040repelled\\040by\\040%s\\040while\\040attempting\\040to\\040board\\040a\\040land\\040unit" "forces\\040prove\\040inept\\040at\\040boarding\\040%s's\\040land\\040unit" -3 2
     Play#1 output Play#1 1 82 "mercenaries\\040board\\040one\\040of\\040%s's\\040land\\040units" "elite\\040forces\\040board\\040%s\\040land\\040unit" -2 2
     Play#1 output Play#1 1 /72
@@ -3079,13 +3079,13 @@
     Play#2 output Play#2 1 A non-aggi, 100 fertility sector can grow 0.12 food per ETU.
     Play#2 output Play#2 1 1000 civilians will harvest 1.3 food per ETU.
     Play#2 output Play#2 1 1000 civilians will give birth to 5.0 babies per ETU.
-    Play#2 output Play#2 1 1000 uncompensated workers will give birth to 2.5 babies.
+    Play#2 output Play#2 1 1000 unfree workers will give birth to 2.5 babies.
     Play#2 output Play#2 1 In one time unit, 1000 people eat 0.5 units of food.
     Play#2 output Play#2 1 1000 babies eat 6.0 units of food becoming adults.
     Play#2 output Play#2 1 No food is needed!
     Play#2 output Play#2 1
     Play#2 output Play#2 1 Banks pay $250.00 in interest per 1000 gold bars per ETU.
-    Play#2 output Play#2 1 1000 civilians generate $8.33, uncompensated workers $1.78 each time unit.
+    Play#2 output Play#2 1 1000 civilians generate $8.33, unfree workers $1.78 each time unit.
     Play#2 output Play#2 1 1000 active military cost $83.33, reserves cost $8.33.
     Play#2 output Play#2 1 Up to 50 avail can roll over an update.
     Play#2 output Play#2 1 Happiness p.e. requires 1 happy stroller per 10000 civilians.
@@ -3194,13 +3194,13 @@
     Play#1 output Play#1 1 A non-aggi, 100 fertility sector can grow 0.12 food per ETU.
     Play#1 output Play#1 1 1000 civilians will harvest 1.3 food per ETU.
     Play#1 output Play#1 1 1000 civilians will give birth to 5.0 babies per ETU.
-    Play#1 output Play#1 1 1000 uncompensated workers will give birth to 2.5 babies.
+    Play#1 output Play#1 1 1000 unfree workers will give birth to 2.5 babies.
     Play#1 output Play#1 1 In one time unit, 1000 people eat 0.5 units of food.
     Play#1 output Play#1 1 1000 babies eat 6.0 units of food becoming adults.
     Play#1 output Play#1 1 No food is needed!
     Play#1 output Play#1 1
     Play#1 output Play#1 1 Banks pay $250.00 in interest per 1000 gold bars per ETU.
-    Play#1 output Play#1 1 1000 civilians generate $8.33, uncompensated workers $1.78 each time unit.
+    Play#1 output Play#1 1 1000 civilians generate $8.33, unfree workers $1.78 each time unit.
     Play#1 output Play#1 1 1000 active military cost $83.33, reserves cost $8.33.
     Play#1 output Play#1 1 Up to 50 avail can roll over an update.
     Play#1 output Play#1 1 Happiness p.e. requires 1 happy stroller per 10000 civilians.

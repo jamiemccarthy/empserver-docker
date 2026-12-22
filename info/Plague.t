@@ -31,7 +31,6 @@ This stage lasts 32 to 63 time units,
 .ti -3
 Stage II -- The infectious phase in which the symptoms first appear --
 orange blotches on the face and hands,
-sometimes accompanied by grey stripes on the genitalia,
 itching of the liver and spleen,
 an uncontrollable fear of ripe tomatoes, etc.
 During this phase the plague is extremely communicable;
@@ -69,11 +68,7 @@ before the end of the series in the spring
 leading to the mysterious \*QNeilson Rating\*U]
 we would have to turn to other disciplines for help.
 It was only by the merest lucky coincidence
-that as I drove home one evening ...
-[here Dr. Welby relates an amusing anecdote
-about a Brownie Scout and the director of a film
-entitled \*QClose Encounters of the Third Grade\*U] ...
-leading us to the following amazing formulation
+that we arrived at the following amazing formulation
 of the relationship between medical research,
 technology, population, standard of living and the Empire Plague:
 .ll
