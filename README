@@ -100,6 +100,13 @@ To build the server and set up a game, follow the steps below.
 Naturally, there's more to running a real game than that, but that's
 beyond the scope of this file.
 
+This is a modified copy of Wolfpack Empire 4.4.1.  James R. McCarthy
+changed it between August and November 2026: the wording of help pages
+and of some server messages and names, and files to build and run it in
+Docker.  The git history at
+<https://github.com/jamiemccarthy/empserver-docker> has each change and
+its date.  The changes are under the same license as Empire.
+
 Please report bugs to <wolfpack@wolfpackempire.com> or via SourceForge
 <http://sourceforge.net/projects/empserver/> (registration required).
 
